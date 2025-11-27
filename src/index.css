@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+#range::-webkit-range-track{
+    border: none;
+    background-color: rgb(14, 131, 234);
+    /* background-color: white; */
+}
